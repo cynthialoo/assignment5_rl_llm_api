@@ -1,0 +1,22 @@
+{
+  "model": "sft.safetensors",
+  "size": 56711696,
+  "sha256": "8f12d840ff34730df43f563f66e4b4b2fbeda0cfc17d6243335f0f19471cfb03",
+  "parts": [
+    {
+      "name": "sft.safetensors.part-000",
+      "size": 20971520,
+      "sha256": "79a8677910b8a3d514c48b2a8eb7b59309bb59a3383941360023cbd3fbfb384c"
+    },
+    {
+      "name": "sft.safetensors.part-001",
+      "size": 20971520,
+      "sha256": "b9dc73a384b74a2a4d394576c10162cd1ccb66b8ee3db447bf49e2fff6fed9a0"
+    },
+    {
+      "name": "sft.safetensors.part-002",
+      "size": 14768656,
+      "sha256": "c7b3c86c9cc0d220631954baed5dff6014cfc40ae475156df41524384ec6a930"
+    }
+  ]
+}

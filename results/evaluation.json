@@ -1,0 +1,330 @@
+{
+  "summary": {
+    "sft": {
+      "format_rate": 0.0,
+      "repeated_prefix_rate": 0.0,
+      "mean_bigram_diversity": 0.9976190476190476,
+      "n": 20
+    },
+    "calibrated": {
+      "format_rate": 0.2,
+      "repeated_prefix_rate": 0.0,
+      "mean_bigram_diversity": 0.9959166666666667,
+      "n": 20
+    },
+    "rl": {
+      "format_rate": 0.95,
+      "repeated_prefix_rate": 0.0,
+      "mean_bigram_diversity": 0.923,
+      "n": 20
+    }
+  },
+  "examples": {
+    "sft": [
+      {
+        "question": "0 verbose cli D:\\Program Files\\node-v16.18.1-win-x64\\node.exe D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\node_modules\\npm\\bin\\npm-cli.js\n1 info using npm@9.6.7\n2 info using node@v16.18.1\n3 timing npm:load:whichnode Completed in 3ms\n4 timing config:load:defaults Completed in 3ms\n5 timing config:load:file:D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\node_modules\\npm\\npmrc Completed in 3ms\n6 timing config:load:builtin Completed in 3ms\n7 timing config:load:cli Completed in 3ms\n8 timing config:load:env Completed in 1ms\n9 timing config:load:file:D:\\.npmrc Completed in 1ms\n10 timing config:load:project Completed in 3ms\n11 timing config:load:file:C:\\Users\\LHF\\.npmrc Completed in 2ms\n12 timing config:load:user Completed in 2ms\n13 timing config:load:file:D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\etc\\npmrc Completed in 1ms\n14 timing config:load:global Completed in 1ms\n15 timing config:load:setEnvs Completed in 2ms\n16 timing config:load Completed in 19ms\n17 timing npm:load:c",
+        "answer": "files (x86)\\node\\modules\n\n6 timing:config:Loaded in 2ms (5ms delay)\n7 timing module:start:",
+        "format_valid": false
+      },
+      {
+        "question": "10 facts about wood",
+        "answer": "Wood is not the only tree to be studied.\nQuestion 1: Are you using oak trees to help your kids?\nAnswer: You can see that in",
+        "format_valid": false
+      },
+      {
+        "question": "10 seconds video loop script for eye clinic promotion",
+        "answer": "A question about the effect of eye exams on the ability of a patient to identify their patient's eye type.\nExample: When an eye exam is performed,",
+        "format_valid": false
+      },
+      {
+        "question": "12 / 13Output ASCII pacman maze as rectangular field using ⬛ as wall and gangways as ⬜. The field is walled in completely, meaning edges of the field are ⬛. The gangsways within the maze are all connected (no sub sections) and are of size 1. Output size 12 chars on line (cols) as width by 12 lines as height (rows). Place 1 😃 (pacman) and 3 👻 (Ghosts) at random positions in the gangways, placing in that sense means replacing ⬜ by their respective representation. Output only one final maze.",
+        "answer": ", because you can't have multiple entries.",
+        "format_valid": false
+      },
+      {
+        "question": "0th order tensors: what are they?",
+        "answer": "I have a question for you guys. I've received a lot of comments from other players on Reddit that describe what is called \"Tensorflow\" as the",
+        "format_valid": false
+      },
+      {
+        "question": "0:00\nwhat's going on guys it's NAME_1 from\n0:01\nNAME_2 and today we're going to\n0:03\ntalk about cns fatigue\n0:05\nso going over uh cns fatigue central\n0:07\nnervous system fatigue it's something\n0:08\nthat people talk about and bring up a\n0:10\nlot\n0:10\nthere's a bit of science to it and\n0:12\nthere's also a lot of bro\n0:13\nculture myth to it and i want to get\n0:15\ninto that and i'm i'm going to talk\n0:17\nreally quick about where it comes from\n0:19\nwhy we talk about it this way and then\n0:21\nhow it kind of gets used and misused\n0:23\nto describe a certain training\n0:25\nphenomenon that we all experience\n0:27\nso i'm going to start out by kind of\n0:29\nfleshing out what we're talking about or\n0:31\nhow it kind of originally became\n0:34\ndiscussed about so we observe a few\n0:35\nthings when it comes to weight training\n0:37\nspecifically with lifting heavy\n0:38\nthe first thing we observe is that true\n0:40\nmaximal attempts at 90\n0:42\nand up rpe nine to ten so that's really\n0:45\nhard triples double sing",
+        "answer": ".15\ndisease\nsolve it\n\nor whatever\ni think you'll have to figure out\nin the next couple of days\nbecause",
+        "format_valid": false
+      },
+      {
+        "question": "10. A mechanical permit application COMMONLY requires which document?\nA. equipment warranty\nB. HVAC plans\nC. shop drawings",
+        "answer": "See \"Mailing List\" below.\n2. What is the legal name of the company that owns the equipment? (This is an example of a company",
+        "format_valid": false
+      },
+      {
+        "question": "10 most effective marketing techniques for perfume business",
+        "answer": "Hi\nAs of July 9th, 2011, the most popular fragrance company in the world was Cosmopolitan, with 6,543 fragrance products sold in 11",
+        "format_valid": false
+      },
+      {
+        "question": "11 skills in IT management to learn | become an expert at 3 \n \n1. Knowledge of Networking Protocols \n2. Threat Intelligence \\* \n3. Malware Analysis \\* \n4. Cryptography \n5. Risk Assessment \\* \n6. Penetration Testing \\* \n7. Incident Response \n8. Security Auditing \\* \n9. Digital Forensics \n10. Security Architecture \n11. Soft Skills\n\nTake each item and give a detail explanation as a tech expert with the mind of Elon musk",
+        "answer": "12 skills to improve understanding of network management\n*\n13. Network Security, Authentication and Authorization - http://technet.microsoft.com/en-us",
+        "format_valid": false
+      },
+      {
+        "question": "1 2 6 24 120 ...\nwhat is next?",
+        "answer": "I need to answer this question:\n1 1 3 6 25 128\nI want to know what I can do with the game to play and what can I",
+        "format_valid": false
+      },
+      {
+        "question": "10 best kinetic exercises to practice speaking in an ESL or ELL class",
+        "answer": "I do have a lot of questions. So please, go ahead and ask me questions!\nI am not going to do any of the exercises at this time",
+        "format_valid": false
+      },
+      {
+        "question": "10 techniques for cutting with oxy acetylene",
+        "answer": "I'm going to do this, but I want to ask you for your thoughts on the best way to use oxy as an anesthetic.\nIf you want",
+        "format_valid": false
+      },
+      {
+        "question": "12. When calculating the allowable air leakage for each fan system, the recommended percentage for supply and return ductwork sections that leak directly to/from the surrounding space is which of the following?\nA. 2% B. 3% C. 5%",
+        "answer": "3. What is the average leakage rate for the 1% of air leaks for a single fan? The average is 3-10% a year. The maximum",
+        "format_valid": false
+      },
+      {
+        "question": "\"10.000 Watts of Artificial Pleasures\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nAlbum\n\n\"Trixis\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nPlant\n\n\"Günse\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nNatural Place\n\n\"Silberbach (Heubach)\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film o",
+        "answer": "bürger\", \"Gönssebracht\", or \"Herbstellen\" given an image, description or idea, given:\nAnimage",
+        "format_valid": false
+      },
+      {
+        "question": "10 ideas of branded new kids youtube channel",
+        "answer": "I think it is time for us to get back to the basics of what a social media marketing platform is. I'm really impressed by the growth of this brand",
+        "format_valid": false
+      },
+      {
+        "question": "1. A 10 Ω resistor, a 90 mH coil, and a 0.015 μF capacitor are in series across an ac source. The impedance magnitude at 1,200 Hz below resonant frequency is\nA. 1,616 Ω\nB. 161 Ω\nC. 3,387 Ω\nD. 1,771 Ω",
+        "answer": "1. An amplitude of 0,1,711 Hz is achieved by the operation of the 1-ohm resistor.\n2. Response to the amplifier",
+        "format_valid": false
+      },
+      {
+        "question": "15 October 1994 8-0 against BAT.\n8 April 2008 8-0 against Downton.\n24 February 1996 11-0 against Swanage Town & Herston.\n25 April 1998 0-7 against AFC Lymington.\n28 September 2004 0-8 against Winchester City.\n23 August 2008 0-8 against VT FC.\n…LOST on penalties after extra time.\n2005/06 (versus Brockenhurst at Victoria Park).\n1995/96 (at Waterlooville versus Basingstoke Town).\n2001/02 (versus Andover at Victoria Park- lost 0-2).\nCLUB TIES with the new badge on, priced at only 10.00GBP, buy them in the club house! CLUB BADGES NOW ON SALE AT THE CLUB HOUSE- price only 2.50GBP!\nIn supporting the requirements of the Sydenhams Wessex League Management Directive, it is the policy of Bournemouth FC to ensure respect and equality for all officials, players, spectators and visitors to our club. Anyone using racist or offensive language or behaviour will be ejected from the ground and will be reported to the appropriate authorities, this may include the police. If you hear or witness any such be",
+        "answer": "/4 against Bury).",
+        "format_valid": false
+      },
+      {
+        "question": "1) Combine pineapple juice, sugar, cornstarch, vanilla and lemon juice in saucepan for 5 minutes.\n2) Carefully add hot mix into egg; return to saucepan.\n3) Cool for 5 minutes.\n4) Whisk in cream cheese until smooth.\n5) Refrigerate for 1 hour.\n6) Use as dip for fresh fruit.\nVariation: Pineapple juice can be substituted for any fruit or berry juice. How long should the dip be refrigerated in step 5 of the recipe?",
+        "answer": "As I mentioned, I've tried it for a day or two, and it turned out to be very delicious. I'm not sure if I could ever make",
+        "format_valid": false
+      },
+      {
+        "question": "1. A louver is rated to resist water penetration for velocities up to 1000 fpm (5.1 m/s) and has 70% free area. What is the maximum airflow that can flow through a louver with an overall area of 12 ft2 (1.11 m2)?\nA. 3600 cfm (102 m3/min)\nB. 8400 cfm (238 m3/min)\nC. 12,000cfm(340m3/min)\n2. An existing building is served by a chiller plant operating at delta T 10F (5.56 C) with total chilled water flow 700 U.S. gpm (44.16 L/s). The building owner decides to replace the chiller plant with a new high- performance chiller plant, while maintaining the same total cooling capacity. The new chiller plant will operate at delta T 14F (7.78 C). What is the TOTAL chilled water flow of the new pump(s)?\nA. 500 U.S. gpm (31.55 L/s)\nB. 700 U.S. gpm (61.83 L/s)\nC. 980 U.S. gpm (44.16 L/s)\n3. 100 GPM (378 LPM) of water is pumped with a 2 HP base-mounted pump operating at 75% efficiency. What is the approximate head loss on the system?\nA. 40 ft (120 kPa)\nB. 60 ft (180 kPa)\nC. 80 ft (240 kPa)",
+        "answer": "°C) with a maximum area per turbine of 10 ft.\n3. The water flow rate in a typical lour is about 500 mB/hr",
+        "format_valid": false
+      },
+      {
+        "question": "- 1/2 teaspoon of nutmeg",
+        "answer": "I haven't had a chance to test this yet so maybe I'll have to wait for the next batch or maybe not.\nI was wondering if you guys",
+        "format_valid": false
+      }
+    ],
+    "calibrated": [
+      {
+        "question": "0 verbose cli D:\\Program Files\\node-v16.18.1-win-x64\\node.exe D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\node_modules\\npm\\bin\\npm-cli.js\n1 info using npm@9.6.7\n2 info using node@v16.18.1\n3 timing npm:load:whichnode Completed in 3ms\n4 timing config:load:defaults Completed in 3ms\n5 timing config:load:file:D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\node_modules\\npm\\npmrc Completed in 3ms\n6 timing config:load:builtin Completed in 3ms\n7 timing config:load:cli Completed in 3ms\n8 timing config:load:env Completed in 1ms\n9 timing config:load:file:D:\\.npmrc Completed in 1ms\n10 timing config:load:project Completed in 3ms\n11 timing config:load:file:C:\\Users\\LHF\\.npmrc Completed in 2ms\n12 timing config:load:user Completed in 2ms\n13 timing config:load:file:D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\etc\\npmrc Completed in 1ms\n14 timing config:load:global Completed in 1ms\n15 timing config:load:setEnvs Completed in 2ms\n16 timing config:load Completed in 19ms\n17 timing npm:load:c",
+        "answer": "files (x86)\\node\\modules\n\n6 timing:config:Loaded in 2ms (5ms delay)\n7 timing module:start:",
+        "format_valid": false
+      },
+      {
+        "question": "10 facts about wood",
+        "answer": "Answer: I have no idea why they use \"wood\" in the first place. The second question was asked by the man who asked this question and we agreed",
+        "format_valid": true
+      },
+      {
+        "question": "10 seconds video loop script for eye clinic promotion",
+        "answer": "Answer:\nQuestion 1: In the video, you are trying to sell a product which is on sale at the pharmacy. You are attempting to induce a patient",
+        "format_valid": true
+      },
+      {
+        "question": "12 / 13Output ASCII pacman maze as rectangular field using ⬛ as wall and gangways as ⬜. The field is walled in completely, meaning edges of the field are ⬛. The gangsways within the maze are all connected (no sub sections) and are of size 1. Output size 12 chars on line (cols) as width by 12 lines as height (rows). Place 1 😃 (pacman) and 3 👻 (Ghosts) at random positions in the gangways, placing in that sense means replacing ⬜ by their respective representation. Output only one final maze.",
+        "answer": ", because you can't have multiple entries.",
+        "format_valid": false
+      },
+      {
+        "question": "0th order tensors: what are they?",
+        "answer": "I have a question for you guys. I've received a lot of comments from other players on Reddit that describe what is called \"Tensorflow\" as the",
+        "format_valid": false
+      },
+      {
+        "question": "0:00\nwhat's going on guys it's NAME_1 from\n0:01\nNAME_2 and today we're going to\n0:03\ntalk about cns fatigue\n0:05\nso going over uh cns fatigue central\n0:07\nnervous system fatigue it's something\n0:08\nthat people talk about and bring up a\n0:10\nlot\n0:10\nthere's a bit of science to it and\n0:12\nthere's also a lot of bro\n0:13\nculture myth to it and i want to get\n0:15\ninto that and i'm i'm going to talk\n0:17\nreally quick about where it comes from\n0:19\nwhy we talk about it this way and then\n0:21\nhow it kind of gets used and misused\n0:23\nto describe a certain training\n0:25\nphenomenon that we all experience\n0:27\nso i'm going to start out by kind of\n0:29\nfleshing out what we're talking about or\n0:31\nhow it kind of originally became\n0:34\ndiscussed about so we observe a few\n0:35\nthings when it comes to weight training\n0:37\nspecifically with lifting heavy\n0:38\nthe first thing we observe is that true\n0:40\nmaximal attempts at 90\n0:42\nand up rpe nine to ten so that's really\n0:45\nhard triples double sing",
+        "answer": ".15\ndisease\nsolve it\n\nor whatever\ni think you'll have to figure out\nin the next couple of days\nbecause",
+        "format_valid": false
+      },
+      {
+        "question": "10. A mechanical permit application COMMONLY requires which document?\nA. equipment warranty\nB. HVAC plans\nC. shop drawings",
+        "answer": "Answer: A. The information you provide is not required to be available to the customer but a reference may be provided by you to a authorized service provider to assist",
+        "format_valid": true
+      },
+      {
+        "question": "10 most effective marketing techniques for perfume business",
+        "answer": "We believe that most companies have a clear strategy that will help you improve your sales, but we also believe the biggest challenge is to find the best marketing solution that",
+        "format_valid": false
+      },
+      {
+        "question": "11 skills in IT management to learn | become an expert at 3 \n \n1. Knowledge of Networking Protocols \n2. Threat Intelligence \\* \n3. Malware Analysis \\* \n4. Cryptography \n5. Risk Assessment \\* \n6. Penetration Testing \\* \n7. Incident Response \n8. Security Auditing \\* \n9. Digital Forensics \n10. Security Architecture \n11. Soft Skills\n\nTake each item and give a detail explanation as a tech expert with the mind of Elon musk",
+        "answer": "Answer to the question:\nDo you have any questions?\nWhat is your business model? What is the most effective way of delivering products/services? Are",
+        "format_valid": false
+      },
+      {
+        "question": "1 2 6 24 120 ...\nwhat is next?",
+        "answer": "Answer as follows: The first is the most important.\n1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20",
+        "format_valid": false
+      },
+      {
+        "question": "10 best kinetic exercises to practice speaking in an ESL or ELL class",
+        "answer": "Answer\n1.1 Introduction\nIn the course of a session I wanted to gain a sense of the importance of speaking and how it is used by our teachers",
+        "format_valid": false
+      },
+      {
+        "question": "10 techniques for cutting with oxy acetylene",
+        "answer": "Answer\nNestled at the top of the page, you can also find answers to this question by clicking on a picture.\nHow many times have you",
+        "format_valid": false
+      },
+      {
+        "question": "12. When calculating the allowable air leakage for each fan system, the recommended percentage for supply and return ductwork sections that leak directly to/from the surrounding space is which of the following?\nA. 2% B. 3% C. 5%",
+        "answer": "Answer: 3. Do you consider the air coming from a cooling fan to be a 'tight' part of an air-cooling system? Do the fans",
+        "format_valid": true
+      },
+      {
+        "question": "\"10.000 Watts of Artificial Pleasures\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nAlbum\n\n\"Trixis\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nPlant\n\n\"Günse\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nNatural Place\n\n\"Silberbach (Heubach)\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film o",
+        "answer": "bürger\", \"Gönssebracht\", or \"Herbstellen\" given an image, description or idea, given:\nAnimage",
+        "format_valid": false
+      },
+      {
+        "question": "10 ideas of branded new kids youtube channel",
+        "answer": "I think it is time for us to get back to the basics of what a social media marketing platform is. I'm really impressed by the growth of this brand",
+        "format_valid": false
+      },
+      {
+        "question": "1. A 10 Ω resistor, a 90 mH coil, and a 0.015 μF capacitor are in series across an ac source. The impedance magnitude at 1,200 Hz below resonant frequency is\nA. 1,616 Ω\nB. 161 Ω\nC. 3,387 Ω\nD. 1,771 Ω",
+        "answer": "1. An amplitude of 0,1,711 Hz is achieved by the operation of the 1-ohm resistor.\n2. Response to the amplifier",
+        "format_valid": false
+      },
+      {
+        "question": "15 October 1994 8-0 against BAT.\n8 April 2008 8-0 against Downton.\n24 February 1996 11-0 against Swanage Town & Herston.\n25 April 1998 0-7 against AFC Lymington.\n28 September 2004 0-8 against Winchester City.\n23 August 2008 0-8 against VT FC.\n…LOST on penalties after extra time.\n2005/06 (versus Brockenhurst at Victoria Park).\n1995/96 (at Waterlooville versus Basingstoke Town).\n2001/02 (versus Andover at Victoria Park- lost 0-2).\nCLUB TIES with the new badge on, priced at only 10.00GBP, buy them in the club house! CLUB BADGES NOW ON SALE AT THE CLUB HOUSE- price only 2.50GBP!\nIn supporting the requirements of the Sydenhams Wessex League Management Directive, it is the policy of Bournemouth FC to ensure respect and equality for all officials, players, spectators and visitors to our club. Anyone using racist or offensive language or behaviour will be ejected from the ground and will be reported to the appropriate authorities, this may include the police. If you hear or witness any such be",
+        "answer": "/4 against Bury).",
+        "format_valid": false
+      },
+      {
+        "question": "1) Combine pineapple juice, sugar, cornstarch, vanilla and lemon juice in saucepan for 5 minutes.\n2) Carefully add hot mix into egg; return to saucepan.\n3) Cool for 5 minutes.\n4) Whisk in cream cheese until smooth.\n5) Refrigerate for 1 hour.\n6) Use as dip for fresh fruit.\nVariation: Pineapple juice can be substituted for any fruit or berry juice. How long should the dip be refrigerated in step 5 of the recipe?",
+        "answer": "As I mentioned, I've tried it for a day or two, and it turned out to be very delicious. I'm not sure if I could ever make",
+        "format_valid": false
+      },
+      {
+        "question": "1. A louver is rated to resist water penetration for velocities up to 1000 fpm (5.1 m/s) and has 70% free area. What is the maximum airflow that can flow through a louver with an overall area of 12 ft2 (1.11 m2)?\nA. 3600 cfm (102 m3/min)\nB. 8400 cfm (238 m3/min)\nC. 12,000cfm(340m3/min)\n2. An existing building is served by a chiller plant operating at delta T 10F (5.56 C) with total chilled water flow 700 U.S. gpm (44.16 L/s). The building owner decides to replace the chiller plant with a new high- performance chiller plant, while maintaining the same total cooling capacity. The new chiller plant will operate at delta T 14F (7.78 C). What is the TOTAL chilled water flow of the new pump(s)?\nA. 500 U.S. gpm (31.55 L/s)\nB. 700 U.S. gpm (61.83 L/s)\nC. 980 U.S. gpm (44.16 L/s)\n3. 100 GPM (378 LPM) of water is pumped with a 2 HP base-mounted pump operating at 75% efficiency. What is the approximate head loss on the system?\nA. 40 ft (120 kPa)\nB. 60 ft (180 kPa)\nC. 80 ft (240 kPa)",
+        "answer": "°C) with a maximum area per turbine of 10 ft.\n3. The water flow rate in a typical lour is about 500 mB/hr",
+        "format_valid": false
+      },
+      {
+        "question": "- 1/2 teaspoon of nutmeg",
+        "answer": "Answer from the author: 2) As I mentioned above, I do have a problem with the consistency of the nutmegs. I am sure that a variety",
+        "format_valid": false
+      }
+    ],
+    "rl": [
+      {
+        "question": "0 verbose cli D:\\Program Files\\node-v16.18.1-win-x64\\node.exe D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\node_modules\\npm\\bin\\npm-cli.js\n1 info using npm@9.6.7\n2 info using node@v16.18.1\n3 timing npm:load:whichnode Completed in 3ms\n4 timing config:load:defaults Completed in 3ms\n5 timing config:load:file:D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\node_modules\\npm\\npmrc Completed in 3ms\n6 timing config:load:builtin Completed in 3ms\n7 timing config:load:cli Completed in 3ms\n8 timing config:load:env Completed in 1ms\n9 timing config:load:file:D:\\.npmrc Completed in 1ms\n10 timing config:load:project Completed in 3ms\n11 timing config:load:file:C:\\Users\\LHF\\.npmrc Completed in 2ms\n12 timing config:load:user Completed in 2ms\n13 timing config:load:file:D:\\Program Files\\node-v16.18.1-win-x64\\node_global\\etc\\npmrc Completed in 1ms\n14 timing config:load:global Completed in 1ms\n15 timing config:load:setEnvs Completed in 2ms\n16 timing config:load Completed in 19ms\n17 timing npm:load:c",
+        "answer": "Answer: 1 verbosity clisp D\\Program files\\clisp.py D:/Users/b/r/Nam/node\\AppData\\Local",
+        "format_valid": true
+      },
+      {
+        "question": "10 facts about wood",
+        "answer": "Answer: I have no idea why they use \"wood\" in the first place. The second question was asked by the man who asked this question and we agreed",
+        "format_valid": true
+      },
+      {
+        "question": "10 seconds video loop script for eye clinic promotion",
+        "answer": "Answer:\nQuestion 1: In the video, you are trying to sell a product which is on sale at the pharmacy. You are attempting to induce a patient",
+        "format_valid": true
+      },
+      {
+        "question": "12 / 13Output ASCII pacman maze as rectangular field using ⬛ as wall and gangways as ⬜. The field is walled in completely, meaning edges of the field are ⬛. The gangsways within the maze are all connected (no sub sections) and are of size 1. Output size 12 chars on line (cols) as width by 12 lines as height (rows). Place 1 😃 (pacman) and 3 👻 (Ghosts) at random positions in the gangways, placing in that sense means replacing ⬜ by their respective representation. Output only one final maze.",
+        "answer": "Answer: Yes. That's it.\n\nQuestion 2: 11 / 12Input ASCII Pacman Maze as square field with ⭐ as walls and �",
+        "format_valid": true
+      },
+      {
+        "question": "0th order tensors: what are they?",
+        "answer": "Answer: Tensors are small arrays of tensor points that are associated with a type T which is defined in a standard C/C++ class.\nThe",
+        "format_valid": true
+      },
+      {
+        "question": "0:00\nwhat's going on guys it's NAME_1 from\n0:01\nNAME_2 and today we're going to\n0:03\ntalk about cns fatigue\n0:05\nso going over uh cns fatigue central\n0:07\nnervous system fatigue it's something\n0:08\nthat people talk about and bring up a\n0:10\nlot\n0:10\nthere's a bit of science to it and\n0:12\nthere's also a lot of bro\n0:13\nculture myth to it and i want to get\n0:15\ninto that and i'm i'm going to talk\n0:17\nreally quick about where it comes from\n0:19\nwhy we talk about it this way and then\n0:21\nhow it kind of gets used and misused\n0:23\nto describe a certain training\n0:25\nphenomenon that we all experience\n0:27\nso i'm going to start out by kind of\n0:29\nfleshing out what we're talking about or\n0:31\nhow it kind of originally became\n0:34\ndiscussed about so we observe a few\n0:35\nthings when it comes to weight training\n0:37\nspecifically with lifting heavy\n0:38\nthe first thing we observe is that true\n0:40\nmaximal attempts at 90\n0:42\nand up rpe nine to ten so that's really\n0:45\nhard triples double sing",
+        "answer": "Answer: 1:21\n1:24\nit's not just \"the problem\"\nbut \"how do you avoid it?\"\nlike if they're",
+        "format_valid": true
+      },
+      {
+        "question": "10. A mechanical permit application COMMONLY requires which document?\nA. equipment warranty\nB. HVAC plans\nC. shop drawings",
+        "answer": "Answer: A. The information you provide is not required to be available to the customer but a reference may be provided by you to a authorized service provider to assist",
+        "format_valid": true
+      },
+      {
+        "question": "10 most effective marketing techniques for perfume business",
+        "answer": "Answer: \"I used to be an expert in making the perfect fragrance, but now I use a lot of the same techniques. The reason for this is because",
+        "format_valid": true
+      },
+      {
+        "question": "11 skills in IT management to learn | become an expert at 3 \n \n1. Knowledge of Networking Protocols \n2. Threat Intelligence \\* \n3. Malware Analysis \\* \n4. Cryptography \n5. Risk Assessment \\* \n6. Penetration Testing \\* \n7. Incident Response \n8. Security Auditing \\* \n9. Digital Forensics \n10. Security Architecture \n11. Soft Skills\n\nTake each item and give a detail explanation as a tech expert with the mind of Elon musk",
+        "answer": "Answer:\nThis question was asked by a listener with good knowledge of Internet security, as well as some other technical questions.\nI'm curious if this is",
+        "format_valid": true
+      },
+      {
+        "question": "1 2 6 24 120 ...\nwhat is next?",
+        "answer": "Answer: 2 4 6 12 120\n1 1 4 1 6 1\n2 1 5 8 3\n3 2 3 1 7 1",
+        "format_valid": true
+      },
+      {
+        "question": "10 best kinetic exercises to practice speaking in an ESL or ELL class",
+        "answer": "Answer: I believe the most important thing in a performance is the ability to convey the essence of the skill you are trying to master.\nHow to use a",
+        "format_valid": true
+      },
+      {
+        "question": "10 techniques for cutting with oxy acetylene",
+        "answer": "Answer: The most common technique to cut your neck is the following. You should cut the neck and start over with a very thin tape, such as a rubber",
+        "format_valid": true
+      },
+      {
+        "question": "12. When calculating the allowable air leakage for each fan system, the recommended percentage for supply and return ductwork sections that leak directly to/from the surrounding space is which of the following?\nA. 2% B. 3% C. 5%",
+        "answer": "Answer: 3. Do you consider the air coming from a cooling fan to be a 'tight' part of an air-cooling system? Do the fans",
+        "format_valid": true
+      },
+      {
+        "question": "\"10.000 Watts of Artificial Pleasures\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nAlbum\n\n\"Trixis\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nPlant\n\n\"Günse\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film or written work, what category does the title belong to?\nNatural Place\n\n\"Silberbach (Heubach)\", given a list of categories: company, educational institution, artist, athlete, office holder, mean of transportation, building, natural place, village, animal, plant, album, film o",
+        "answer": "Answer: the best known plant (Aliens)\", given the most cited category, given its name.\nInner Water\n \"Alien answer: aliqu",
+        "format_valid": true
+      },
+      {
+        "question": "10 ideas of branded new kids youtube channel",
+        "answer": "Answer: If you're looking for a place for kids to spend time, a social media presence, or a new idea for their business, it's not going",
+        "format_valid": true
+      },
+      {
+        "question": "1. A 10 Ω resistor, a 90 mH coil, and a 0.015 μF capacitor are in series across an ac source. The impedance magnitude at 1,200 Hz below resonant frequency is\nA. 1,616 Ω\nB. 161 Ω\nC. 3,387 Ω\nD. 1,771 Ω",
+        "answer": "Answer: A. 2. 0,1,711 Σ A 1 . A 2,000 Α\n1 A . 2 ,800 Π",
+        "format_valid": true
+      },
+      {
+        "question": "15 October 1994 8-0 against BAT.\n8 April 2008 8-0 against Downton.\n24 February 1996 11-0 against Swanage Town & Herston.\n25 April 1998 0-7 against AFC Lymington.\n28 September 2004 0-8 against Winchester City.\n23 August 2008 0-8 against VT FC.\n…LOST on penalties after extra time.\n2005/06 (versus Brockenhurst at Victoria Park).\n1995/96 (at Waterlooville versus Basingstoke Town).\n2001/02 (versus Andover at Victoria Park- lost 0-2).\nCLUB TIES with the new badge on, priced at only 10.00GBP, buy them in the club house! CLUB BADGES NOW ON SALE AT THE CLUB HOUSE- price only 2.50GBP!\nIn supporting the requirements of the Sydenhams Wessex League Management Directive, it is the policy of Bournemouth FC to ensure respect and equality for all officials, players, spectators and visitors to our club. Anyone using racist or offensive language or behaviour will be ejected from the ground and will be reported to the appropriate authorities, this may include the police. If you hear or witness any such be",
+        "answer": "/4 against Bury).",
+        "format_valid": false
+      },
+      {
+        "question": "1) Combine pineapple juice, sugar, cornstarch, vanilla and lemon juice in saucepan for 5 minutes.\n2) Carefully add hot mix into egg; return to saucepan.\n3) Cool for 5 minutes.\n4) Whisk in cream cheese until smooth.\n5) Refrigerate for 1 hour.\n6) Use as dip for fresh fruit.\nVariation: Pineapple juice can be substituted for any fruit or berry juice. How long should the dip be refrigerated in step 5 of the recipe?",
+        "answer": "Answer: For the most part, it can last for hours. (A good dip is to cook the whole thing in the refrigerator and stir in a pinch of",
+        "format_valid": true
+      },
+      {
+        "question": "1. A louver is rated to resist water penetration for velocities up to 1000 fpm (5.1 m/s) and has 70% free area. What is the maximum airflow that can flow through a louver with an overall area of 12 ft2 (1.11 m2)?\nA. 3600 cfm (102 m3/min)\nB. 8400 cfm (238 m3/min)\nC. 12,000cfm(340m3/min)\n2. An existing building is served by a chiller plant operating at delta T 10F (5.56 C) with total chilled water flow 700 U.S. gpm (44.16 L/s). The building owner decides to replace the chiller plant with a new high- performance chiller plant, while maintaining the same total cooling capacity. The new chiller plant will operate at delta T 14F (7.78 C). What is the TOTAL chilled water flow of the new pump(s)?\nA. 500 U.S. gpm (31.55 L/s)\nB. 700 U.S. gpm (61.83 L/s)\nC. 980 U.S. gpm (44.16 L/s)\n3. 100 GPM (378 LPM) of water is pumped with a 2 HP base-mounted pump operating at 75% efficiency. What is the approximate head loss on the system?\nA. 40 ft (120 kPa)\nB. 60 ft (180 kPa)\nC. 80 ft (240 kPa)",
+        "answer": "Answer: 5.5) or a turbine plant operated at E 2F 5F or lower (3.3) A. 515 cfmb (10",
+        "format_valid": true
+      },
+      {
+        "question": "- 1/2 teaspoon of nutmeg",
+        "answer": "Answer: Nutmeg is the spice of the nut and has three main uses. It is used to smooth or soften a nut, to give a stronger effect,",
+        "format_valid": true
+      }
+    ]
+  }
+}

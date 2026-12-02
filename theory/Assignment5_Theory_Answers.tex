@@ -1,0 +1,99 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,booktabs}
+\usepackage[margin=0.95in]{geometry}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlength{\emergencystretch}{2em}
+
+\begin{document}
+\begin{center}
+{\LARGE\bfseries Assignment 5: Theory Answers}\\[0.35em]
+{\large From Generation to Reasoning}
+\end{center}
+
+\section*{2 Theory: Reinforcement Learning}
+
+\subsection*{Question 1: Values under a uniform random policy}
+
+The vocabulary is $\mathcal V=\{\text{I},\text{like},\text{pizza}\}$.
+At each step the policy chooses each word with probability $1/3$,
+including a word that has already appeared. An episode has exactly three
+words. The only nonzero terminal reward is $+10$ for
+$(\text{I},\text{like},\text{pizza})$. All rewards before termination are
+zero, and $\gamma=1$.
+
+\textbf{1. One-word and two-word states.} There are $3^1=3$ one-word
+states:
+\[
+[\text{I}],\qquad [\text{like}],\qquad [\text{pizza}].
+\]
+There are $3^2=9$ two-word states:
+\[
+\begin{array}{lll}
+[\text{I},\text{I}] & [\text{I},\text{like}] & [\text{I},\text{pizza}]\\
+\lbrack\text{like},\text{I}] & [\text{like},\text{like}] & [\text{like},\text{pizza}]\\
+\lbrack\text{pizza},\text{I}] & [\text{pizza},\text{like}] & [\text{pizza},\text{pizza}].
+\end{array}
+\]
+Repeated words are allowed because the policy chooses independently from
+the full vocabulary at each step.
+
+\textbf{2. Terminal states.} Each of the three positions has three choices,
+so the number of complete sentences is
+\[
+|\mathcal V|^3=3\cdot3\cdot3=\boxed{27}.
+\]
+Exactly one of these, $[\text{I},\text{like},\text{pizza}]$, has nonzero
+reward. Thus the answer to the second count is $\boxed{1}$.
+
+\textbf{3. State values.} Because the only reward occurs at the end and
+$\gamma=1$, for any partial sentence $s$,
+\[
+V^\pi(s)=\mathbb E_\pi[R\mid s]
+=10\Pr_\pi\!\left([\text{I},\text{like},\text{pizza}]\mid s\right).
+\]
+The required probabilities and values are:
+\begin{align*}
+V^\pi([\,])
+ &=10\left(\frac13\right)^3
+ =\boxed{\frac{10}{27}\approx0.37037},\\[0.35em]
+V^\pi([\text{I}])
+ &=10\left(\frac13\right)^2
+ =\boxed{\frac{10}{9}\approx1.11111},\\[0.35em]
+V^\pi([\text{I},\text{like}])
+ &=10\left(\frac13\right)
+ =\boxed{\frac{10}{3}\approx3.33333},\\[0.35em]
+V^\pi([\text{I},\text{pizza}])
+ &=10(0)=\boxed{0}.
+\end{align*}
+From $[\text{I},\text{pizza}]$, the second word is already wrong, so no
+choice of the final word can form the rewarded sentence.
+
+\subsection*{Question 2: One Q-learning update}
+
+For a transition from $s$ to $s'$ after action $a$, Q-learning updates the
+old estimate by the temporal-difference error:
+\[
+\boxed{Q_{\mathrm{new}}(s,a)=Q_{\mathrm{old}}(s,a)
++\alpha\left[r+\gamma\max_{a'}Q(s',a')-Q_{\mathrm{old}}(s,a)\right].}
+\]
+Here $s=[\text{I}]$, $a=\text{like}$, and
+$s'=[\text{I},\text{like}]$. Since this is only the second word, the
+episode has not ended. The task gives reward only at the end, hence $r=0$.
+The next-state action values are $1.0$, $0.5$, and $2.0$, so
+\[
+\max_{a'}Q([\text{I},\text{like}],a')
+=\max\{1.0,0.5,2.0\}=2.0.
+\]
+Substitute $Q_{\mathrm{old}}([\text{I}],\text{like})=1.0$,
+$\alpha=0.5$, and $\gamma=1$:
+\begin{align*}
+Q_{\mathrm{new}}([\text{I}],\text{like})
+ &=1.0+0.5\,[0+1(2.0)-1.0]\\
+ &=1.0+0.5(1.0)\\
+ &=\boxed{1.5}.
+\end{align*}
+The other listed Q-values are not updated by this one transition.
+
+\end{document}

@@ -1,0 +1,9 @@
+{
+  "format": "one Answer: prefix followed by nonempty answer text",
+  "first_id": 23998,
+  "second_id": 25,
+  "alternate_first_id": 33706,
+  "first_bias": 18.28020668029785,
+  "second_bias": 7.453097820281982,
+  "algorithm": "on-policy REINFORCE over the first two GPT-2 token actions"
+}

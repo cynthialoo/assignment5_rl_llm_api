@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+.DS_Store
+data/
+models/sft/
+models/rl/
+models/warmup/
+models/consolidated/
+models/servable/sft.safetensors
+experiments/
+*.aux
+*.log
+*.out

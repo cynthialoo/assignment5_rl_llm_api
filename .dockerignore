@@ -1,0 +1,14 @@
+.venv
+data
+results
+tests
+theory
+*.ipynb
+__pycache__
+*.pyc
+.git
+models/sft
+models/rl
+models/warmup
+models/consolidated
+models/servable/sft.safetensors

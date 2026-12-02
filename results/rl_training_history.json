@@ -1,0 +1,1817 @@
+{
+  "source_checkpoint": "models/sft",
+  "algorithm": "on-policy REINFORCE over the first two GPT-2 token actions",
+  "format": "one Answer: prefix followed by nonempty answer text",
+  "first_id": 23998,
+  "second_id": 25,
+  "alternate_first_id": 33706,
+  "initial_first_bias": 6.895357608795166,
+  "initial_second_bias": -1.3197029829025269,
+  "first_bias": 18.28020668029785,
+  "second_bias": 7.453097820281982,
+  "seed": 42,
+  "updates": 300,
+  "batch_size": 8,
+  "history": [
+    {
+      "update": 1,
+      "format_reward_rate": 0.125,
+      "first_bias": 6.975357532501221,
+      "second_bias": -1.2397029399871826
+    },
+    {
+      "update": 2,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.032201766967773,
+      "second_bias": -1.183532476425171
+    },
+    {
+      "update": 3,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.079105377197266,
+      "second_bias": -1.1387741565704346
+    },
+    {
+      "update": 4,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.119528770446777,
+      "second_bias": -1.1007521152496338
+    },
+    {
+      "update": 5,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.146692752838135,
+      "second_bias": -1.0670104026794434
+    },
+    {
+      "update": 6,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.167900562286377,
+      "second_bias": -1.0371170043945312
+    },
+    {
+      "update": 7,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.181260585784912,
+      "second_bias": -1.0078998804092407
+    },
+    {
+      "update": 8,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.198215484619141,
+      "second_bias": -0.9812993407249451
+    },
+    {
+      "update": 9,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.2142252922058105,
+      "second_bias": -0.9570313096046448
+    },
+    {
+      "update": 10,
+      "format_reward_rate": 0.25,
+      "first_bias": 7.255524635314941,
+      "second_bias": -0.9127918481826782
+    },
+    {
+      "update": 11,
+      "format_reward_rate": 0.125,
+      "first_bias": 7.304221153259277,
+      "second_bias": -0.8590003848075867
+    },
+    {
+      "update": 12,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.345229148864746,
+      "second_bias": -0.8094799518585205
+    },
+    {
+      "update": 13,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.3828887939453125,
+      "second_bias": -0.7640262246131897
+    },
+    {
+      "update": 14,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.416657447814941,
+      "second_bias": -0.7220245599746704
+    },
+    {
+      "update": 15,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.449051380157471,
+      "second_bias": -0.7220245599746704
+    },
+    {
+      "update": 16,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.4790730476379395,
+      "second_bias": -0.6836326122283936
+    },
+    {
+      "update": 17,
+      "format_reward_rate": 0.125,
+      "first_bias": 7.513034343719482,
+      "second_bias": -0.633433997631073
+    },
+    {
+      "update": 18,
+      "format_reward_rate": 0.125,
+      "first_bias": 7.556070327758789,
+      "second_bias": -0.5849274396896362
+    },
+    {
+      "update": 19,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.594418048858643,
+      "second_bias": -0.5397307872772217
+    },
+    {
+      "update": 20,
+      "format_reward_rate": 0.125,
+      "first_bias": 7.639588356018066,
+      "second_bias": -0.48802798986434937
+    },
+    {
+      "update": 21,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.68138313293457,
+      "second_bias": -0.44061532616615295
+    },
+    {
+      "update": 22,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.719135284423828,
+      "second_bias": -0.39662230014801025
+    },
+    {
+      "update": 23,
+      "format_reward_rate": 0.125,
+      "first_bias": 7.759937286376953,
+      "second_bias": -0.3495038151741028
+    },
+    {
+      "update": 24,
+      "format_reward_rate": 0.0,
+      "first_bias": 7.797611713409424,
+      "second_bias": -0.30652308464050293
+    },
+    {
+      "update": 25,
+      "format_reward_rate": 0.125,
+      "first_bias": 7.842912673950195,
+      "second_bias": -0.25916633009910583
+    },
+    {
+      "update": 26,
+      "format_reward_rate": 0.25,
+      "first_bias": 7.896731376647949,
+      "second_bias": -0.20176279544830322
+    },
+    {
+      "update": 27,
+      "format_reward_rate": 0.125,
+      "first_bias": 7.952019691467285,
+      "second_bias": -0.14282581210136414
+    },
+    {
+      "update": 28,
+      "format_reward_rate": 0.25,
+      "first_bias": 8.014217376708984,
+      "second_bias": -0.07626060396432877
+    },
+    {
+      "update": 29,
+      "format_reward_rate": 0.125,
+      "first_bias": 8.073345184326172,
+      "second_bias": -0.005862616002559662
+    },
+    {
+      "update": 30,
+      "format_reward_rate": 0.125,
+      "first_bias": 8.13505744934082,
+      "second_bias": 0.06106652319431305
+    },
+    {
+      "update": 31,
+      "format_reward_rate": 0.125,
+      "first_bias": 8.196054458618164,
+      "second_bias": 0.13069270551204681
+    },
+    {
+      "update": 32,
+      "format_reward_rate": 0.125,
+      "first_bias": 8.25835132598877,
+      "second_bias": 0.20091038942337036
+    },
+    {
+      "update": 33,
+      "format_reward_rate": 0.0,
+      "first_bias": 8.318650245666504,
+      "second_bias": 0.20091038942337036
+    },
+    {
+      "update": 34,
+      "format_reward_rate": 0.25,
+      "first_bias": 8.38309097290039,
+      "second_bias": 0.27496418356895447
+    },
+    {
+      "update": 35,
+      "format_reward_rate": 0.0,
+      "first_bias": 8.442877769470215,
+      "second_bias": 0.3433297872543335
+    },
+    {
+      "update": 36,
+      "format_reward_rate": 0.125,
+      "first_bias": 8.503561019897461,
+      "second_bias": 0.4146133065223694
+    },
+    {
+      "update": 37,
+      "format_reward_rate": 0.25,
+      "first_bias": 8.567737579345703,
+      "second_bias": 0.48496943712234497
+    },
+    {
+      "update": 38,
+      "format_reward_rate": 0.25,
+      "first_bias": 8.63919734954834,
+      "second_bias": 0.5579782128334045
+    },
+    {
+      "update": 39,
+      "format_reward_rate": 0.375,
+      "first_bias": 8.716395378112793,
+      "second_bias": 0.6342259645462036
+    },
+    {
+      "update": 40,
+      "format_reward_rate": 0.5,
+      "first_bias": 8.79990291595459,
+      "second_bias": 0.7170610427856445
+    },
+    {
+      "update": 41,
+      "format_reward_rate": 0.25,
+      "first_bias": 8.883845329284668,
+      "second_bias": 0.8022156357765198
+    },
+    {
+      "update": 42,
+      "format_reward_rate": 0.125,
+      "first_bias": 8.967076301574707,
+      "second_bias": 0.8820977807044983
+    },
+    {
+      "update": 43,
+      "format_reward_rate": 0.5,
+      "first_bias": 9.053317070007324,
+      "second_bias": 0.9675227999687195
+    },
+    {
+      "update": 44,
+      "format_reward_rate": 0.5,
+      "first_bias": 9.142656326293945,
+      "second_bias": 1.0554918050765991
+    },
+    {
+      "update": 45,
+      "format_reward_rate": 0.0,
+      "first_bias": 9.22994327545166,
+      "second_bias": 1.1380081176757812
+    },
+    {
+      "update": 46,
+      "format_reward_rate": 0.0,
+      "first_bias": 9.309815406799316,
+      "second_bias": 1.2195124626159668
+    },
+    {
+      "update": 47,
+      "format_reward_rate": 0.125,
+      "first_bias": 9.384528160095215,
+      "second_bias": 1.2968854904174805
+    },
+    {
+      "update": 48,
+      "format_reward_rate": 0.375,
+      "first_bias": 9.464167594909668,
+      "second_bias": 1.3774770498275757
+    },
+    {
+      "update": 49,
+      "format_reward_rate": 0.375,
+      "first_bias": 9.552347183227539,
+      "second_bias": 1.4583983421325684
+    },
+    {
+      "update": 50,
+      "format_reward_rate": 0.625,
+      "first_bias": 9.643636703491211,
+      "second_bias": 1.5434261560440063
+    },
+    {
+      "update": 51,
+      "format_reward_rate": 0.625,
+      "first_bias": 9.738382339477539,
+      "second_bias": 1.627295970916748
+    },
+    {
+      "update": 52,
+      "format_reward_rate": 0.5,
+      "first_bias": 9.832677841186523,
+      "second_bias": 1.7119094133377075
+    },
+    {
+      "update": 53,
+      "format_reward_rate": 0.5,
+      "first_bias": 9.924476623535156,
+      "second_bias": 1.7965143918991089
+    },
+    {
+      "update": 54,
+      "format_reward_rate": 0.25,
+      "first_bias": 10.012251853942871,
+      "second_bias": 1.879284143447876
+    },
+    {
+      "update": 55,
+      "format_reward_rate": 0.375,
+      "first_bias": 10.099946975708008,
+      "second_bias": 1.9618138074874878
+    },
+    {
+      "update": 56,
+      "format_reward_rate": 0.875,
+      "first_bias": 10.187914848327637,
+      "second_bias": 2.0457611083984375
+    },
+    {
+      "update": 57,
+      "format_reward_rate": 0.125,
+      "first_bias": 10.276308059692383,
+      "second_bias": 2.127629280090332
+    },
+    {
+      "update": 58,
+      "format_reward_rate": 0.625,
+      "first_bias": 10.365951538085938,
+      "second_bias": 2.2061619758605957
+    },
+    {
+      "update": 59,
+      "format_reward_rate": 0.25,
+      "first_bias": 10.451935768127441,
+      "second_bias": 2.2789969444274902
+    },
+    {
+      "update": 60,
+      "format_reward_rate": 0.5,
+      "first_bias": 10.540181159973145,
+      "second_bias": 2.349855899810791
+    },
+    {
+      "update": 61,
+      "format_reward_rate": 0.75,
+      "first_bias": 10.63180160522461,
+      "second_bias": 2.4193055629730225
+    },
+    {
+      "update": 62,
+      "format_reward_rate": 0.875,
+      "first_bias": 10.720100402832031,
+      "second_bias": 2.4870285987854004
+    },
+    {
+      "update": 63,
+      "format_reward_rate": 0.875,
+      "first_bias": 10.804515838623047,
+      "second_bias": 2.551527738571167
+    },
+    {
+      "update": 64,
+      "format_reward_rate": 0.625,
+      "first_bias": 10.882369995117188,
+      "second_bias": 2.6234536170959473
+    },
+    {
+      "update": 65,
+      "format_reward_rate": 0.125,
+      "first_bias": 10.966635704040527,
+      "second_bias": 2.6966464519500732
+    },
+    {
+      "update": 66,
+      "format_reward_rate": 0.375,
+      "first_bias": 11.045991897583008,
+      "second_bias": 2.773134469985962
+    },
+    {
+      "update": 67,
+      "format_reward_rate": 0.375,
+      "first_bias": 11.1207914352417,
+      "second_bias": 2.8553578853607178
+    },
+    {
+      "update": 68,
+      "format_reward_rate": 1.0,
+      "first_bias": 11.191304206848145,
+      "second_bias": 2.934034824371338
+    },
+    {
+      "update": 69,
+      "format_reward_rate": 0.375,
+      "first_bias": 11.258099555969238,
+      "second_bias": 3.0195436477661133
+    },
+    {
+      "update": 70,
+      "format_reward_rate": 0.625,
+      "first_bias": 11.325234413146973,
+      "second_bias": 3.0985419750213623
+    },
+    {
+      "update": 71,
+      "format_reward_rate": 0.25,
+      "first_bias": 11.393227577209473,
+      "second_bias": 3.1706957817077637
+    },
+    {
+      "update": 72,
+      "format_reward_rate": 0.75,
+      "first_bias": 11.460925102233887,
+      "second_bias": 3.2424733638763428
+    },
+    {
+      "update": 73,
+      "format_reward_rate": 0.75,
+      "first_bias": 11.527979850769043,
+      "second_bias": 3.3091390132904053
+    },
+    {
+      "update": 74,
+      "format_reward_rate": 0.875,
+      "first_bias": 11.59078598022461,
+      "second_bias": 3.3712081909179688
+    },
+    {
+      "update": 75,
+      "format_reward_rate": 0.875,
+      "first_bias": 11.649398803710938,
+      "second_bias": 3.428513765335083
+    },
+    {
+      "update": 76,
+      "format_reward_rate": 0.75,
+      "first_bias": 11.71076774597168,
+      "second_bias": 3.4815049171447754
+    },
+    {
+      "update": 77,
+      "format_reward_rate": 0.625,
+      "first_bias": 11.766946792602539,
+      "second_bias": 3.54075026512146
+    },
+    {
+      "update": 78,
+      "format_reward_rate": 0.375,
+      "first_bias": 11.819145202636719,
+      "second_bias": 3.6029000282287598
+    },
+    {
+      "update": 79,
+      "format_reward_rate": 0.75,
+      "first_bias": 11.864859580993652,
+      "second_bias": 3.6640372276306152
+    },
+    {
+      "update": 80,
+      "format_reward_rate": 0.875,
+      "first_bias": 11.9066801071167,
+      "second_bias": 3.7284445762634277
+    },
+    {
+      "update": 81,
+      "format_reward_rate": 0.5,
+      "first_bias": 11.947710037231445,
+      "second_bias": 3.7894766330718994
+    },
+    {
+      "update": 82,
+      "format_reward_rate": 0.75,
+      "first_bias": 11.987160682678223,
+      "second_bias": 3.845381736755371
+    },
+    {
+      "update": 83,
+      "format_reward_rate": 0.5,
+      "first_bias": 12.0269775390625,
+      "second_bias": 3.8981566429138184
+    },
+    {
+      "update": 84,
+      "format_reward_rate": 0.625,
+      "first_bias": 12.07390308380127,
+      "second_bias": 3.947618246078491
+    },
+    {
+      "update": 85,
+      "format_reward_rate": 0.875,
+      "first_bias": 12.119329452514648,
+      "second_bias": 3.9932336807250977
+    },
+    {
+      "update": 86,
+      "format_reward_rate": 0.75,
+      "first_bias": 12.161189079284668,
+      "second_bias": 4.043891429901123
+    },
+    {
+      "update": 87,
+      "format_reward_rate": 0.875,
+      "first_bias": 12.199931144714355,
+      "second_bias": 4.090214252471924
+    },
+    {
+      "update": 88,
+      "format_reward_rate": 0.875,
+      "first_bias": 12.236812591552734,
+      "second_bias": 4.132686138153076
+    },
+    {
+      "update": 89,
+      "format_reward_rate": 0.75,
+      "first_bias": 12.270569801330566,
+      "second_bias": 4.173307418823242
+    },
+    {
+      "update": 90,
+      "format_reward_rate": 0.5,
+      "first_bias": 12.304210662841797,
+      "second_bias": 4.216426849365234
+    },
+    {
+      "update": 91,
+      "format_reward_rate": 0.875,
+      "first_bias": 12.336222648620605,
+      "second_bias": 4.257665157318115
+    },
+    {
+      "update": 92,
+      "format_reward_rate": 1.0,
+      "first_bias": 12.365727424621582,
+      "second_bias": 4.2956647872924805
+    },
+    {
+      "update": 93,
+      "format_reward_rate": 0.625,
+      "first_bias": 12.399255752563477,
+      "second_bias": 4.330915927886963
+    },
+    {
+      "update": 94,
+      "format_reward_rate": 0.5,
+      "first_bias": 12.4459810256958,
+      "second_bias": 4.363022804260254
+    },
+    {
+      "update": 95,
+      "format_reward_rate": 0.375,
+      "first_bias": 12.495256423950195,
+      "second_bias": 4.392298221588135
+    },
+    {
+      "update": 96,
+      "format_reward_rate": 0.75,
+      "first_bias": 12.543728828430176,
+      "second_bias": 4.428073883056641
+    },
+    {
+      "update": 97,
+      "format_reward_rate": 0.875,
+      "first_bias": 12.58951473236084,
+      "second_bias": 4.460914134979248
+    },
+    {
+      "update": 98,
+      "format_reward_rate": 0.875,
+      "first_bias": 12.631497383117676,
+      "second_bias": 4.491020679473877
+    },
+    {
+      "update": 99,
+      "format_reward_rate": 0.875,
+      "first_bias": 12.669952392578125,
+      "second_bias": 4.518520355224609
+    },
+    {
+      "update": 100,
+      "format_reward_rate": 0.875,
+      "first_bias": 12.706803321838379,
+      "second_bias": 4.5437116622924805
+    },
+    {
+      "update": 101,
+      "format_reward_rate": 0.625,
+      "first_bias": 12.740198135375977,
+      "second_bias": 4.57869291305542
+    },
+    {
+      "update": 102,
+      "format_reward_rate": 0.5,
+      "first_bias": 12.775250434875488,
+      "second_bias": 4.617821216583252
+    },
+    {
+      "update": 103,
+      "format_reward_rate": 0.625,
+      "first_bias": 12.814461708068848,
+      "second_bias": 4.663768291473389
+    },
+    {
+      "update": 104,
+      "format_reward_rate": 1.0,
+      "first_bias": 12.850272178649902,
+      "second_bias": 4.705801963806152
+    },
+    {
+      "update": 105,
+      "format_reward_rate": 0.625,
+      "first_bias": 12.891412734985352,
+      "second_bias": 4.7444281578063965
+    },
+    {
+      "update": 106,
+      "format_reward_rate": 0.75,
+      "first_bias": 12.92995548248291,
+      "second_bias": 4.779563903808594
+    },
+    {
+      "update": 107,
+      "format_reward_rate": 0.625,
+      "first_bias": 12.976274490356445,
+      "second_bias": 4.811755180358887
+    },
+    {
+      "update": 108,
+      "format_reward_rate": 0.625,
+      "first_bias": 13.033324241638184,
+      "second_bias": 4.841444492340088
+    },
+    {
+      "update": 109,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.086319923400879,
+      "second_bias": 4.868588447570801
+    },
+    {
+      "update": 110,
+      "format_reward_rate": 0.75,
+      "first_bias": 13.134525299072266,
+      "second_bias": 4.904224395751953
+    },
+    {
+      "update": 111,
+      "format_reward_rate": 0.75,
+      "first_bias": 13.178136825561523,
+      "second_bias": 4.947357177734375
+    },
+    {
+      "update": 112,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.220256805419922,
+      "second_bias": 4.986570358276367
+    },
+    {
+      "update": 113,
+      "format_reward_rate": 0.625,
+      "first_bias": 13.258431434631348,
+      "second_bias": 5.033833026885986
+    },
+    {
+      "update": 114,
+      "format_reward_rate": 0.5,
+      "first_bias": 13.300331115722656,
+      "second_bias": 5.087329864501953
+    },
+    {
+      "update": 115,
+      "format_reward_rate": 1.0,
+      "first_bias": 13.342228889465332,
+      "second_bias": 5.13681697845459
+    },
+    {
+      "update": 116,
+      "format_reward_rate": 1.0,
+      "first_bias": 13.380290985107422,
+      "second_bias": 5.181825637817383
+    },
+    {
+      "update": 117,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.417311668395996,
+      "second_bias": 5.224677085876465
+    },
+    {
+      "update": 118,
+      "format_reward_rate": 0.75,
+      "first_bias": 13.452245712280273,
+      "second_bias": 5.263520240783691
+    },
+    {
+      "update": 119,
+      "format_reward_rate": 0.5,
+      "first_bias": 13.490257263183594,
+      "second_bias": 5.299102306365967
+    },
+    {
+      "update": 120,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.533659934997559,
+      "second_bias": 5.332479476928711
+    },
+    {
+      "update": 121,
+      "format_reward_rate": 1.0,
+      "first_bias": 13.576312065124512,
+      "second_bias": 5.362947463989258
+    },
+    {
+      "update": 122,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.615079879760742,
+      "second_bias": 5.390610218048096
+    },
+    {
+      "update": 123,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.65029525756836,
+      "second_bias": 5.41569709777832
+    },
+    {
+      "update": 124,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.68603801727295,
+      "second_bias": 5.438472747802734
+    },
+    {
+      "update": 125,
+      "format_reward_rate": 0.75,
+      "first_bias": 13.718415260314941,
+      "second_bias": 5.45960807800293
+    },
+    {
+      "update": 126,
+      "format_reward_rate": 0.75,
+      "first_bias": 13.758386611938477,
+      "second_bias": 5.479743003845215
+    },
+    {
+      "update": 127,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.795578956604004,
+      "second_bias": 5.498520374298096
+    },
+    {
+      "update": 128,
+      "format_reward_rate": 1.0,
+      "first_bias": 13.829280853271484,
+      "second_bias": 5.5156354904174805
+    },
+    {
+      "update": 129,
+      "format_reward_rate": 0.625,
+      "first_bias": 13.867347717285156,
+      "second_bias": 5.545046806335449
+    },
+    {
+      "update": 130,
+      "format_reward_rate": 0.75,
+      "first_bias": 13.903708457946777,
+      "second_bias": 5.571693420410156
+    },
+    {
+      "update": 131,
+      "format_reward_rate": 0.5,
+      "first_bias": 13.945053100585938,
+      "second_bias": 5.596096038818359
+    },
+    {
+      "update": 132,
+      "format_reward_rate": 0.875,
+      "first_bias": 13.987632751464844,
+      "second_bias": 5.61843204498291
+    },
+    {
+      "update": 133,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.027499198913574,
+      "second_bias": 5.638722896575928
+    },
+    {
+      "update": 134,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.063716888427734,
+      "second_bias": 5.6571502685546875
+    },
+    {
+      "update": 135,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.096555709838867,
+      "second_bias": 5.686668395996094
+    },
+    {
+      "update": 136,
+      "format_reward_rate": 1.0,
+      "first_bias": 14.127758026123047,
+      "second_bias": 5.71342658996582
+    },
+    {
+      "update": 137,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.156006813049316,
+      "second_bias": 5.738030433654785
+    },
+    {
+      "update": 138,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.184287071228027,
+      "second_bias": 5.761077880859375
+    },
+    {
+      "update": 139,
+      "format_reward_rate": 1.0,
+      "first_bias": 14.212215423583984,
+      "second_bias": 5.782328128814697
+    },
+    {
+      "update": 140,
+      "format_reward_rate": 1.0,
+      "first_bias": 14.237499237060547,
+      "second_bias": 5.8016228675842285
+    },
+    {
+      "update": 141,
+      "format_reward_rate": 0.625,
+      "first_bias": 14.266904830932617,
+      "second_bias": 5.828403472900391
+    },
+    {
+      "update": 142,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.296183586120605,
+      "second_bias": 5.8526434898376465
+    },
+    {
+      "update": 143,
+      "format_reward_rate": 0.625,
+      "first_bias": 14.327735900878906,
+      "second_bias": 5.874817371368408
+    },
+    {
+      "update": 144,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.362606048583984,
+      "second_bias": 5.8950419425964355
+    },
+    {
+      "update": 145,
+      "format_reward_rate": 1.0,
+      "first_bias": 14.396570205688477,
+      "second_bias": 5.913456916809082
+    },
+    {
+      "update": 146,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.427459716796875,
+      "second_bias": 5.930150985717773
+    },
+    {
+      "update": 147,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.455513000488281,
+      "second_bias": 5.945271968841553
+    },
+    {
+      "update": 148,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.487369537353516,
+      "second_bias": 5.958982467651367
+    },
+    {
+      "update": 149,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.516195297241211,
+      "second_bias": 5.971671104431152
+    },
+    {
+      "update": 150,
+      "format_reward_rate": 0.625,
+      "first_bias": 14.544539451599121,
+      "second_bias": 5.996906757354736
+    },
+    {
+      "update": 151,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.571524620056152,
+      "second_bias": 6.032038688659668
+    },
+    {
+      "update": 152,
+      "format_reward_rate": 1.0,
+      "first_bias": 14.595941543579102,
+      "second_bias": 6.063859939575195
+    },
+    {
+      "update": 153,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.628304481506348,
+      "second_bias": 6.092723846435547
+    },
+    {
+      "update": 154,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.659475326538086,
+      "second_bias": 6.118834018707275
+    },
+    {
+      "update": 155,
+      "format_reward_rate": 0.625,
+      "first_bias": 14.693795204162598,
+      "second_bias": 6.1426310539245605
+    },
+    {
+      "update": 156,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.721015930175781,
+      "second_bias": 6.176403045654297
+    },
+    {
+      "update": 157,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.747936248779297,
+      "second_bias": 6.206959247589111
+    },
+    {
+      "update": 158,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.772509574890137,
+      "second_bias": 6.234602451324463
+    },
+    {
+      "update": 159,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.794882774353027,
+      "second_bias": 6.259599685668945
+    },
+    {
+      "update": 160,
+      "format_reward_rate": 1.0,
+      "first_bias": 14.81599235534668,
+      "second_bias": 6.282216548919678
+    },
+    {
+      "update": 161,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.835110664367676,
+      "second_bias": 6.302862644195557
+    },
+    {
+      "update": 162,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.865213394165039,
+      "second_bias": 6.3219451904296875
+    },
+    {
+      "update": 163,
+      "format_reward_rate": 0.875,
+      "first_bias": 14.89486312866211,
+      "second_bias": 6.339423656463623
+    },
+    {
+      "update": 164,
+      "format_reward_rate": 1.0,
+      "first_bias": 14.921664237976074,
+      "second_bias": 6.355264663696289
+    },
+    {
+      "update": 165,
+      "format_reward_rate": 1.0,
+      "first_bias": 14.948555946350098,
+      "second_bias": 6.370272636413574
+    },
+    {
+      "update": 166,
+      "format_reward_rate": 0.75,
+      "first_bias": 14.977521896362305,
+      "second_bias": 6.383846759796143
+    },
+    {
+      "update": 167,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.007033348083496,
+      "second_bias": 6.396257400512695
+    },
+    {
+      "update": 168,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.034563064575195,
+      "second_bias": 6.407792568206787
+    },
+    {
+      "update": 169,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.062541961669922,
+      "second_bias": 6.418242454528809
+    },
+    {
+      "update": 170,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.088149070739746,
+      "second_bias": 6.427708148956299
+    },
+    {
+      "update": 171,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.111501693725586,
+      "second_bias": 6.436275959014893
+    },
+    {
+      "update": 172,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.133180618286133,
+      "second_bias": 6.4440412521362305
+    },
+    {
+      "update": 173,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.152819633483887,
+      "second_bias": 6.451209545135498
+    },
+    {
+      "update": 174,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.172101974487305,
+      "second_bias": 6.471897125244141
+    },
+    {
+      "update": 175,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.191183090209961,
+      "second_bias": 6.490764617919922
+    },
+    {
+      "update": 176,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.208426475524902,
+      "second_bias": 6.507839202880859
+    },
+    {
+      "update": 177,
+      "format_reward_rate": 0.625,
+      "first_bias": 15.23475170135498,
+      "second_bias": 6.535813331604004
+    },
+    {
+      "update": 178,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.264168739318848,
+      "second_bias": 6.5610880851745605
+    },
+    {
+      "update": 179,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.294394493103027,
+      "second_bias": 6.584044933319092
+    },
+    {
+      "update": 180,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.322439193725586,
+      "second_bias": 6.605063438415527
+    },
+    {
+      "update": 181,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.363700866699219,
+      "second_bias": 6.624063968658447
+    },
+    {
+      "update": 182,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.401395797729492,
+      "second_bias": 6.641244888305664
+    },
+    {
+      "update": 183,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.435726165771484,
+      "second_bias": 6.656774520874023
+    },
+    {
+      "update": 184,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.467239379882812,
+      "second_bias": 6.670820236206055
+    },
+    {
+      "update": 185,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.495771408081055,
+      "second_bias": 6.6836419105529785
+    },
+    {
+      "update": 186,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.526286125183105,
+      "second_bias": 6.695493698120117
+    },
+    {
+      "update": 187,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.555459022521973,
+      "second_bias": 6.706360816955566
+    },
+    {
+      "update": 188,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.581804275512695,
+      "second_bias": 6.716206073760986
+    },
+    {
+      "update": 189,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.606348037719727,
+      "second_bias": 6.725558757781982
+    },
+    {
+      "update": 190,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.635608673095703,
+      "second_bias": 6.734015941619873
+    },
+    {
+      "update": 191,
+      "format_reward_rate": 0.625,
+      "first_bias": 15.676560401916504,
+      "second_bias": 6.7417426109313965
+    },
+    {
+      "update": 192,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.714075088500977,
+      "second_bias": 6.748976707458496
+    },
+    {
+      "update": 193,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.752948760986328,
+      "second_bias": 6.755532741546631
+    },
+    {
+      "update": 194,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.788689613342285,
+      "second_bias": 6.761473655700684
+    },
+    {
+      "update": 195,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.821388244628906,
+      "second_bias": 6.766852378845215
+    },
+    {
+      "update": 196,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.851262092590332,
+      "second_bias": 6.771729946136475
+    },
+    {
+      "update": 197,
+      "format_reward_rate": 0.75,
+      "first_bias": 15.87834644317627,
+      "second_bias": 6.776257038116455
+    },
+    {
+      "update": 198,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.904364585876465,
+      "second_bias": 6.780606269836426
+    },
+    {
+      "update": 199,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.933347702026367,
+      "second_bias": 6.784670352935791
+    },
+    {
+      "update": 200,
+      "format_reward_rate": 1.0,
+      "first_bias": 15.959513664245605,
+      "second_bias": 6.788371562957764
+    },
+    {
+      "update": 201,
+      "format_reward_rate": 0.875,
+      "first_bias": 15.984031677246094,
+      "second_bias": 6.792145729064941
+    },
+    {
+      "update": 202,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.01471710205078,
+      "second_bias": 6.795566082000732
+    },
+    {
+      "update": 203,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.0471248626709,
+      "second_bias": 6.7987565994262695
+    },
+    {
+      "update": 204,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.076740264892578,
+      "second_bias": 6.8018646240234375
+    },
+    {
+      "update": 205,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.10986328125,
+      "second_bias": 6.804693222045898
+    },
+    {
+      "update": 206,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.140695571899414,
+      "second_bias": 6.807266712188721
+    },
+    {
+      "update": 207,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.169153213500977,
+      "second_bias": 6.809604167938232
+    },
+    {
+      "update": 208,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.195087432861328,
+      "second_bias": 6.811734676361084
+    },
+    {
+      "update": 209,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.218664169311523,
+      "second_bias": 6.813771724700928
+    },
+    {
+      "update": 210,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.241413116455078,
+      "second_bias": 6.815856456756592
+    },
+    {
+      "update": 211,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.26297378540039,
+      "second_bias": 6.817869663238525
+    },
+    {
+      "update": 212,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.282434463500977,
+      "second_bias": 6.819714546203613
+    },
+    {
+      "update": 213,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.301130294799805,
+      "second_bias": 6.82175350189209
+    },
+    {
+      "update": 214,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.31886863708496,
+      "second_bias": 6.823606967926025
+    },
+    {
+      "update": 215,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.3404483795166,
+      "second_bias": 6.825362682342529
+    },
+    {
+      "update": 216,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.360164642333984,
+      "second_bias": 6.827139854431152
+    },
+    {
+      "update": 217,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.378767013549805,
+      "second_bias": 6.828782558441162
+    },
+    {
+      "update": 218,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.396835327148438,
+      "second_bias": 6.8302812576293945
+    },
+    {
+      "update": 219,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.413991928100586,
+      "second_bias": 6.8316450119018555
+    },
+    {
+      "update": 220,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.42963981628418,
+      "second_bias": 6.832892894744873
+    },
+    {
+      "update": 221,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.443988800048828,
+      "second_bias": 6.834111213684082
+    },
+    {
+      "update": 222,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.465850830078125,
+      "second_bias": 6.835407257080078
+    },
+    {
+      "update": 223,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.486469268798828,
+      "second_bias": 6.836703777313232
+    },
+    {
+      "update": 224,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.505075454711914,
+      "second_bias": 6.837900638580322
+    },
+    {
+      "update": 225,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.523433685302734,
+      "second_bias": 6.839344024658203
+    },
+    {
+      "update": 226,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.54082679748535,
+      "second_bias": 6.840657711029053
+    },
+    {
+      "update": 227,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.56897735595703,
+      "second_bias": 6.8419108390808105
+    },
+    {
+      "update": 228,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.594554901123047,
+      "second_bias": 6.843214988708496
+    },
+    {
+      "update": 229,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.618270874023438,
+      "second_bias": 6.84442663192749
+    },
+    {
+      "update": 230,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.64130973815918,
+      "second_bias": 6.845534324645996
+    },
+    {
+      "update": 231,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.663196563720703,
+      "second_bias": 6.8465447425842285
+    },
+    {
+      "update": 232,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.683067321777344,
+      "second_bias": 6.847472190856934
+    },
+    {
+      "update": 233,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.701297760009766,
+      "second_bias": 6.848394870758057
+    },
+    {
+      "update": 234,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.719158172607422,
+      "second_bias": 6.867643356323242
+    },
+    {
+      "update": 235,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.744199752807617,
+      "second_bias": 6.885126113891602
+    },
+    {
+      "update": 236,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.766794204711914,
+      "second_bias": 6.900926113128662
+    },
+    {
+      "update": 237,
+      "format_reward_rate": 0.75,
+      "first_bias": 16.78890037536621,
+      "second_bias": 6.9338059425354
+    },
+    {
+      "update": 238,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.80983543395996,
+      "second_bias": 6.96348237991333
+    },
+    {
+      "update": 239,
+      "format_reward_rate": 0.625,
+      "first_bias": 16.847320556640625,
+      "second_bias": 6.990331649780273
+    },
+    {
+      "update": 240,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.881322860717773,
+      "second_bias": 7.0147552490234375
+    },
+    {
+      "update": 241,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.921470642089844,
+      "second_bias": 7.036808490753174
+    },
+    {
+      "update": 242,
+      "format_reward_rate": 1.0,
+      "first_bias": 16.95952606201172,
+      "second_bias": 7.056733131408691
+    },
+    {
+      "update": 243,
+      "format_reward_rate": 0.875,
+      "first_bias": 16.995296478271484,
+      "second_bias": 7.074718952178955
+    },
+    {
+      "update": 244,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.027679443359375,
+      "second_bias": 7.090959548950195
+    },
+    {
+      "update": 245,
+      "format_reward_rate": 0.75,
+      "first_bias": 17.057308197021484,
+      "second_bias": 7.10569429397583
+    },
+    {
+      "update": 246,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.086463928222656,
+      "second_bias": 7.119182109832764
+    },
+    {
+      "update": 247,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.113309860229492,
+      "second_bias": 7.131436824798584
+    },
+    {
+      "update": 248,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.137527465820312,
+      "second_bias": 7.142509937286377
+    },
+    {
+      "update": 249,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.16175651550293,
+      "second_bias": 7.152749538421631
+    },
+    {
+      "update": 250,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.185304641723633,
+      "second_bias": 7.161999225616455
+    },
+    {
+      "update": 251,
+      "format_reward_rate": 0.75,
+      "first_bias": 17.215394973754883,
+      "second_bias": 7.170391082763672
+    },
+    {
+      "update": 252,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.24262809753418,
+      "second_bias": 7.178079605102539
+    },
+    {
+      "update": 253,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.278432846069336,
+      "second_bias": 7.1850266456604
+    },
+    {
+      "update": 254,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.313663482666016,
+      "second_bias": 7.1913042068481445
+    },
+    {
+      "update": 255,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.347497940063477,
+      "second_bias": 7.196975231170654
+    },
+    {
+      "update": 256,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.37808609008789,
+      "second_bias": 7.202102184295654
+    },
+    {
+      "update": 257,
+      "format_reward_rate": 0.75,
+      "first_bias": 17.406280517578125,
+      "second_bias": 7.206791877746582
+    },
+    {
+      "update": 258,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.433656692504883,
+      "second_bias": 7.211170673370361
+    },
+    {
+      "update": 259,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.45877456665039,
+      "second_bias": 7.2152018547058105
+    },
+    {
+      "update": 260,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.481430053710938,
+      "second_bias": 7.218854904174805
+    },
+    {
+      "update": 261,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.503070831298828,
+      "second_bias": 7.22238826751709
+    },
+    {
+      "update": 262,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.523935317993164,
+      "second_bias": 7.225582599639893
+    },
+    {
+      "update": 263,
+      "format_reward_rate": 0.75,
+      "first_bias": 17.552946090698242,
+      "second_bias": 7.22851037979126
+    },
+    {
+      "update": 264,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.579179763793945,
+      "second_bias": 7.231266498565674
+    },
+    {
+      "update": 265,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.60314178466797,
+      "second_bias": 7.2337751388549805
+    },
+    {
+      "update": 266,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.6286678314209,
+      "second_bias": 7.236047267913818
+    },
+    {
+      "update": 267,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.654462814331055,
+      "second_bias": 7.238103866577148
+    },
+    {
+      "update": 268,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.677776336669922,
+      "second_bias": 7.239969253540039
+    },
+    {
+      "update": 269,
+      "format_reward_rate": 0.75,
+      "first_bias": 17.699634552001953,
+      "second_bias": 7.2417097091674805
+    },
+    {
+      "update": 270,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.721712112426758,
+      "second_bias": 7.243415832519531
+    },
+    {
+      "update": 271,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.741945266723633,
+      "second_bias": 7.245029926300049
+    },
+    {
+      "update": 272,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.760194778442383,
+      "second_bias": 7.246501445770264
+    },
+    {
+      "update": 273,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.780702590942383,
+      "second_bias": 7.248049736022949
+    },
+    {
+      "update": 274,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.800884246826172,
+      "second_bias": 7.249454021453857
+    },
+    {
+      "update": 275,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.819690704345703,
+      "second_bias": 7.2507710456848145
+    },
+    {
+      "update": 276,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.836273193359375,
+      "second_bias": 7.271423816680908
+    },
+    {
+      "update": 277,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.851497650146484,
+      "second_bias": 7.290073871612549
+    },
+    {
+      "update": 278,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.869997024536133,
+      "second_bias": 7.306903839111328
+    },
+    {
+      "update": 279,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.890108108520508,
+      "second_bias": 7.322089195251465
+    },
+    {
+      "update": 280,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.90828514099121,
+      "second_bias": 7.335794448852539
+    },
+    {
+      "update": 281,
+      "format_reward_rate": 0.75,
+      "first_bias": 17.925729751586914,
+      "second_bias": 7.34821081161499
+    },
+    {
+      "update": 282,
+      "format_reward_rate": 0.875,
+      "first_bias": 17.944278717041016,
+      "second_bias": 7.3595380783081055
+    },
+    {
+      "update": 283,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.961288452148438,
+      "second_bias": 7.369823455810547
+    },
+    {
+      "update": 284,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.97662925720215,
+      "second_bias": 7.379114151000977
+    },
+    {
+      "update": 285,
+      "format_reward_rate": 1.0,
+      "first_bias": 17.991527557373047,
+      "second_bias": 7.387699127197266
+    },
+    {
+      "update": 286,
+      "format_reward_rate": 0.875,
+      "first_bias": 18.006999969482422,
+      "second_bias": 7.395447254180908
+    },
+    {
+      "update": 287,
+      "format_reward_rate": 0.75,
+      "first_bias": 18.03319549560547,
+      "second_bias": 7.402474403381348
+    },
+    {
+      "update": 288,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.056861877441406,
+      "second_bias": 7.408910274505615
+    },
+    {
+      "update": 289,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.07840919494629,
+      "second_bias": 7.41473388671875
+    },
+    {
+      "update": 290,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.0987548828125,
+      "second_bias": 7.419999122619629
+    },
+    {
+      "update": 291,
+      "format_reward_rate": 0.875,
+      "first_bias": 18.12134552001953,
+      "second_bias": 7.424752712249756
+    },
+    {
+      "update": 292,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.141742706298828,
+      "second_bias": 7.429047107696533
+    },
+    {
+      "update": 293,
+      "format_reward_rate": 0.75,
+      "first_bias": 18.161489486694336,
+      "second_bias": 7.432962417602539
+    },
+    {
+      "update": 294,
+      "format_reward_rate": 0.875,
+      "first_bias": 18.18269157409668,
+      "second_bias": 7.436598300933838
+    },
+    {
+      "update": 295,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.202014923095703,
+      "second_bias": 7.439935684204102
+    },
+    {
+      "update": 296,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.219440460205078,
+      "second_bias": 7.442957401275635
+    },
+    {
+      "update": 297,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.23603057861328,
+      "second_bias": 7.445857524871826
+    },
+    {
+      "update": 298,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.25208282470703,
+      "second_bias": 7.448480129241943
+    },
+    {
+      "update": 299,
+      "format_reward_rate": 0.875,
+      "first_bias": 18.26685905456543,
+      "second_bias": 7.450873851776123
+    },
+    {
+      "update": 300,
+      "format_reward_rate": 1.0,
+      "first_bias": 18.28020668029785,
+      "second_bias": 7.453097820281982
+    }
+  ]
+}

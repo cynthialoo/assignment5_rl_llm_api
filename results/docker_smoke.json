@@ -1,0 +1,25 @@
+{
+  "health": {
+    "status": "ok",
+    "sft_checkpoint_available": true,
+    "rl_checkpoint_available": true,
+    "format_prefix": "Answer:"
+  },
+  "request": {
+    "start_word": "What is reinforcement learning?",
+    "length": 32,
+    "seed": 42
+  },
+  "sft_response": {
+    "generated_text": "The term reinforcement was coined by Charles Darwin in 1845, to describe the process of learning to obey rules. The process is called reinforcement-learning because it is",
+    "model_stage": "sft",
+    "format_prefix": "Answer:",
+    "format_valid": false
+  },
+  "rl_response": {
+    "generated_text": "Answer: reinforcement is the process by which the brain learns to process information and then adapt it to the new situation. Learning is accomplished by learning from other people and",
+    "model_stage": "rl",
+    "format_prefix": "Answer:",
+    "format_valid": true
+  }
+}

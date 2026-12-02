@@ -1,0 +1,14 @@
+{
+  "base_model": "openai-community/gpt2",
+  "seed": 42,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.9366965740919113,
+      "val_loss": 2.605524013439814,
+      "steps": 48
+    }
+  ],
+  "train_records": 96,
+  "val_records": 24
+}
